@@ -1,0 +1,19 @@
+"name": "Fried Liver Attack",
+  "eco": "C57",
+  "lines": [
+    {
+      "name": "Main Line",
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Nxd5", "Nxf7"]
+    },
+    {
+      "name": "Line 2 - Polerio Trap",
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "Bc5", "Nxf7"]
+    },
+    {
+      "name": "Line 3 - Traxler Variation",
+      "moves": ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "Bc5", "Nxf7", "Bxf2+"]
+    }
+    // Add up to 15 lines
+  ],
+  "tips": "The Fried Liver Attack is a sharp tactical opening. Focus on quick development and watch for traps against your king."
+}
